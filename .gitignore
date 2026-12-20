@@ -1,0 +1,9 @@
+.env
+*.log
+.idea/
+*.iml
+target/
+node_modules/
+dist/
+.angular/
+.vscode/
